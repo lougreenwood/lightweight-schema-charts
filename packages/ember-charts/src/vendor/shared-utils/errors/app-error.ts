@@ -145,8 +145,8 @@ export abstract class AppError<const TErrorArgs extends AppErrorArgs>
       errorGroup: this.errorGroup,
       message: this.message,
       meta: this.meta,
-      name: this.name,
       severity: this.severity,
+      time: new Date().toISOString(),
       type: this.type,
     };
   }

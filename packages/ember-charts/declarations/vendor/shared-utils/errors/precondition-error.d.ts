@@ -75,7 +75,7 @@ export declare const PreconditionError: {
             errorGroup: (import("./app-error").AppErrorArgs & TErrorArgs)["errorGroup"];
             message: string;
             meta: (import("./app-error").AppErrorArgs & TErrorArgs)["meta"];
-            name: string;
+            time: string;
             severity: import("../logger/types").LogSeverity;
             type: (import("./app-error").AppErrorArgs & TErrorArgs)["type"];
         };

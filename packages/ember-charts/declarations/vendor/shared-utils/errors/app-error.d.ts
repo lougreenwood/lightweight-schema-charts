@@ -59,7 +59,7 @@ export declare abstract class AppError<const TErrorArgs extends AppErrorArgs> ex
         errorGroup: TErrorArgs["errorGroup"];
         message: string;
         meta: TErrorArgs["meta"];
-        name: string;
+        time: string;
         severity: LogSeverity;
         type: TErrorArgs["type"];
     };
@@ -91,7 +91,7 @@ export declare function createAppError<const TType extends string>({ defaultEmit
             errorGroup: (AppErrorArgs & TErrorArgs)["errorGroup"];
             message: string;
             meta: (AppErrorArgs & TErrorArgs)["meta"];
-            name: string;
+            time: string;
             severity: LogSeverity;
             type: (AppErrorArgs & TErrorArgs)["type"];
         };
