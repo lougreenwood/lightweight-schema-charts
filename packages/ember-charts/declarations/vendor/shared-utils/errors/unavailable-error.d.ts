@@ -65,8 +65,8 @@ export declare const UnavailableError: {
             errorGroup: (import("./app-error").AppErrorArgs & TErrorArgs)["errorGroup"];
             message: string;
             meta: (import("./app-error").AppErrorArgs & TErrorArgs)["meta"];
-            time: string;
             severity: import("../logger/types").LogSeverity;
+            time: string;
             type: (import("./app-error").AppErrorArgs & TErrorArgs)["type"];
         };
         message: string;

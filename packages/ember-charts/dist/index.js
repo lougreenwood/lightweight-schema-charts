@@ -78,8 +78,8 @@ class AppError extends Error {
       errorGroup: this.errorGroup,
       message: this.message,
       meta: this.meta,
-      name: this.name,
       severity: this.severity,
+      time: new Date().toISOString(),
       type: this.type
     };
   }
